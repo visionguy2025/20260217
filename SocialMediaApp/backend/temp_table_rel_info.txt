@@ -1,0 +1,17 @@
+User ↔ Post → One-to-many (a user can have many posts)
+
+Post ↔ Comment → One-to-many (a post can have many comments)
+
+User ↔ Comment → One-to-many (a user can make many comments)
+
+User ↔ FriendRequest → One-to-many (sent/received requests)
+
+User ↔ Friendship → One-to-many (a user can have many friends)
+
+User ↔ Message → One-to-many (sent/received messages)
+
+Post/Comment ↔ Reaction → One-to-many (a post or comment can have many reactions)
+
+User ↔ Reaction → One-to-many (a user can react many times)
+
+Post ↔ Tag → Many-to-many (a post can have many tags, a tag can belong to many posts)

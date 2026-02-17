@@ -1,0 +1,14 @@
+■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+
+Answer only what I have asked. I'm started to make an untitled social media app as full stack web dev project, now I'm on backend side (web API ASP.NET N-tier backend), I wonder which Entities (except User, its coming from package Microsoft.AspNetCore.Identity.EntityFrameworkCore, and do not give me fields, cols, I ask names too see whats next) I will need ? I want to keep it simple so I can catch up in 14 days. So I have considered these:
+- CRUD operations
+- search (people)
+- add fiend
+- share post (text, image, image and text, depends on user)
+- send message each other
+- like or dislike posts
+- add comments or reply someone's
+- profile dashboard, some settings
+- Authentication and Authorization
+
+■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
